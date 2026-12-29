@@ -2,7 +2,7 @@
   "title": "moons & mother tongues",
   "author": "Zachary Jourdan Braiker",
   "review": true,
-  "site_origin": "https://mother-tongue-zach.durjoy.chatgpt.site",
+  "site_origin": "https://moonsandmothertongues.com",
   "poems": [
     {
       "id": "01",
@@ -1151,5 +1151,7 @@
       }
     ]
   },
-  "source_sha256": "01e4a3c3a1f65cba12de4870cab536398bf9e0357d5981beee16dfe917a94873"
+  "source_sha256": "01e4a3c3a1f65cba12de4870cab536398bf9e0357d5981beee16dfe917a94873",
+  "host_configured": true,
+  "indexing_enabled": true
 }
