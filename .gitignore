@@ -1,0 +1,9 @@
+.git
+.vercel/
+.env
+.env.*
+__pycache__/
+*.pyc
+*.tmp
+.DS_Store
+.venv/
